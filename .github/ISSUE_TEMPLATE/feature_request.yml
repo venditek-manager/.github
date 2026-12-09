@@ -1,0 +1,75 @@
+name: Feature request
+description: Propose a scoped improvement with a verifiable outcome
+title: "feat: "
+labels:
+  - enhancement
+  - status:needs-review
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Describe the problem before prescribing implementation. Opening an issue does not approve implementation; a maintainer must apply `status:approved` before a pull request is opened.
+
+        Remove secrets and private data from examples, screenshots, URLs, hostnames, account details, and environment output. Use placeholders such as `<token>`, `<user>`, or `<hostname>`.
+
+  - type: checkboxes
+    id: preflight
+    attributes:
+      label: Pre-flight checks
+      options:
+        - label: I searched open and closed issues and did not find an equivalent request.
+          required: true
+        - label: I removed secrets and private data from all submitted evidence.
+          required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or opportunity
+      description: Explain the user or operational need and why the current behavior is insufficient.
+    validations:
+      required: true
+
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Requested outcome
+      description: Describe the observable capability or result, without requiring a specific implementation.
+    validations:
+      required: true
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Motivating evidence
+      description: Provide sanitized examples, measurements, workflows, or links that show the need.
+    validations:
+      required: true
+
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      description: Define the smallest useful boundary and explicitly identify exclusions.
+      placeholder: "In scope: ...\nOut of scope: ..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: acceptance-criteria
+    attributes:
+      label: Acceptance criteria
+      description: List observable, testable conditions for completion.
+      placeholder: |
+        - [ ] ...
+        - [ ] ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Note relevant workarounds or approaches and why they are insufficient.
+    validations:
+      required: false
